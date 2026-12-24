@@ -62,3 +62,7 @@ comments: true
 오웰이 "우리가 두려워하는 것에 의해 파괴될 것"을 경고했다면, 헉슬리는 "우리가 사랑하는 것에 의해 파괴될 것"을 경고했다는 어느 비평이 오래 남습니다. 두 권을 이어 읽고 나니, 2026년은 후자가 더 가까이 와 있는 것 같아 마음이 복잡해지더군요.
 
 (병렬독서 중이라 다음 독후감이 뭐가 될지는 또 모르겠네요.)
+
+---
+
+*읽은 책은 제가 만든 독서 기록 앱 [책글귀](https://play.google.com/store/apps/details?id=io.github.tgparkk.bookquote&referrer=utm_source%3Dblog%26utm_campaign%3Dreview)에 기록하고 있습니다. (안드로이드)*

@@ -24,3 +24,7 @@ comments: true
 근데 카뮈 말대로면 그건 고장이 아니라 사양입니다. 느끼는 방식이 다를 뿐이라고.
 
 솔직히 읽고 나서 해결된 건 없습니다. 여전히 모르겠습니다. 근데 이 질문을 혼자만 한 게 아니었다는 건 알게 됐습니다. 짧고 금방 읽히니까 한번 읽어보세요.
+
+---
+
+*읽은 책은 제가 만든 독서 기록 앱 [책글귀](https://play.google.com/store/apps/details?id=io.github.tgparkk.bookquote&referrer=utm_source%3Dblog%26utm_campaign%3Dreview)에 기록하고 있습니다. (안드로이드)*

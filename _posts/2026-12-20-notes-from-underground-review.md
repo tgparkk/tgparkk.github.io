@@ -30,3 +30,7 @@ comments: true
 다만 다른 점도 있었습니다. 지하 인간의 화살은 결국 바깥을 향합니다. 장교에게, 동창들에게, 리자에게 심술을 부리죠. 제 화살은 주로 안쪽을 향합니다. 같은 자의식 과잉에서 출발했는데 방향이 갈린 셈입니다.
 
 하지만 저도... 외부에 표출할 때가 없진 않겠죠..?
+
+---
+
+*읽은 책은 제가 만든 독서 기록 앱 [책글귀](https://play.google.com/store/apps/details?id=io.github.tgparkk.bookquote&referrer=utm_source%3Dblog%26utm_campaign%3Dreview)에 기록하고 있습니다. (안드로이드)*

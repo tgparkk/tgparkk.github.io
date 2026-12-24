@@ -40,3 +40,7 @@ comments: true
 (사실 더 자세한 경험담을 적으려 했으나 멈췄어요. 이런게 바로 내부당원의 이중사고...?)
 
 (사실 저는 병렬독서를 하고있어서 다음 독후감은 뭐가 될지 모르겠네요.)
+
+---
+
+*이 책에서 밑줄 그은 문장은 제가 만든 독서 기록 앱 [책글귀](https://play.google.com/store/apps/details?id=io.github.tgparkk.bookquote&referrer=utm_source%3Dblog%26utm_campaign%3Dreview)에 남겨 두었습니다. (안드로이드)*

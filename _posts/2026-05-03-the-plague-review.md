@@ -26,3 +26,7 @@ comments: true
 여전히 인간의 존재의의를 정확히 모르겠습니다.
 
 다음은 실존주의, 철학 쪽으로 가볼까 합니다. 답 찾으러는 아니고요, 같은 질문 안고 걸어간 사람들이 더 있다는 걸 확인하고 싶을 뿐입니다.
+
+---
+
+*이 책에서 밑줄 그은 문장은 제가 만든 독서 기록 앱 [책글귀](https://play.google.com/store/apps/details?id=io.github.tgparkk.bookquote&referrer=utm_source%3Dblog%26utm_campaign%3Dreview)에 남겨 두었습니다. (안드로이드)*
